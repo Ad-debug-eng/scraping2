@@ -5,9 +5,9 @@
     "provider": "JioHotstar"
   },
   {
-    "title": "Mastram",
-    "image": "https://images.justwatch.com/poster/320919938/s332/mastram.jpg",
-    "provider": "Amazon Prime"
+    "title": "Akka",
+    "image": "https://images.justwatch.com/poster/324986110/s332/akka-2026.jpg",
+    "provider": "Netflix"
   },
   {
     "title": "The Mentalist",
@@ -15,18 +15,13 @@
     "provider": "Amazon Prime"
   },
   {
-    "title": "Ramayana: Rise of a Legend",
-    "image": "https://images.justwatch.com/poster/357176145/s332/ramayana.jpg",
-    "provider": "Amazon Prime"
-  },
-  {
-    "title": "Akka",
-    "image": "https://images.justwatch.com/poster/324986110/s332/akka-2026.jpg",
+    "title": "Dhindora",
+    "image": "https://images.justwatch.com/poster/321397232/s332/dhindora.jpg",
     "provider": "Netflix"
   },
   {
-    "title": "Sapio",
-    "image": "https://images.justwatch.com/poster/314225969/s332/sapio.jpg",
+    "title": "Mirzapur",
+    "image": "https://images.justwatch.com/poster/340839284/s332/mirzapur.jpg",
     "provider": "Amazon Prime"
   },
   {
@@ -35,18 +30,23 @@
     "provider": "JioHotstar"
   },
   {
-    "title": "Mirzapur",
-    "image": "https://images.justwatch.com/poster/340839284/s332/mirzapur.jpg",
-    "provider": "Amazon Prime"
-  },
-  {
-    "title": "Erotic Stories",
-    "image": "https://images.justwatch.com/poster/354635588/s332/erotic-stories.jpg",
+    "title": "Campus Drivers",
+    "image": "https://images.justwatch.com/poster/357092225/s332/campus-drivers.jpg",
     "provider": "Amazon Prime"
   },
   {
     "title": "Off Campus",
     "image": "https://images.justwatch.com/poster/342690321/s332/off-campus.jpg",
+    "provider": "Amazon Prime"
+  },
+  {
+    "title": "Student of the Year: After Dark",
+    "image": "https://images.justwatch.com/poster/357150015/s332/student-of-the-year-after-dark.jpg",
+    "provider": "JioHotstar"
+  },
+  {
+    "title": "The Lord of the Rings: The Rings of Power",
+    "image": "https://images.justwatch.com/poster/260075695/s332/the-lord-of-the-rings-the-rings-of-power.jpg",
     "provider": "Amazon Prime"
   }
 ]
